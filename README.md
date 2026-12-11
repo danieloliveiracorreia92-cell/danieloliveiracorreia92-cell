@@ -62,7 +62,7 @@ Busco **estágio em Desenvolvimento de Software ou Segurança da Informação**.
 
 ## 📫 Contato
 
-- 💼 LinkedIn: [linkedin.com/in/SEU-PERFIL](https:www.linkedin.com/in/daniel-oliveira-b0b15224a)
+- 💼 LinkedIn: [linkedin.com/in/SEU-PERFIL](www.linkedin.com/in/daniel-oliveira-b0b15224a)
 - 🐙 GitHub: [danieloliveiracorreia92-cell](https://github.com/danieloliveiracorreia92-cell)
 - ✉️ E-mail: SEU-EMAIL@exemplo.com
 
