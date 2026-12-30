@@ -45,7 +45,7 @@ Busco **estágio em Desenvolvimento de Software ou Segurança da Informação**.
 
 | Projeto | Descrição | Tecnologias | Status |
 |---|---|---|---|
-| [Painel de finanças](https://github.com/danieloliveiracorreia92-cell/Painel-financas ) | Sistema de gestão com estoque, clientes e fornecedores | Python, SQL | 🚧 Em andamento |
+| [Painel de finanças](https://github.com/danieloliveiracorreia92-cell/Painel-financas ) | Sistema de gestão com estoque, clientes e fornecedores | Python, SQL | concluído. |
 | [Portfólio Web](https://github.com/danieloliveiracorreia92-cell/NOME-DO-REPOSITORIO) | Site de apresentação profissional | HTML, CSS, JavaScript | 🚧 Em andamento |
 | [Estudos de Segurança Web](https://github.com/danieloliveiracorreia92-cell/NOME-DO-REPOSITORIO) | Anotações e práticas sobre OWASP Top 10 | OWASP | 📝 Em estudo |
 | [Laboratório SOC](https://github.com/danieloliveiracorreia92-cell/NOME-DO-REPOSITORIO) | Monitoramento e análise de eventos em ambiente de laboratório | Linux | 📝 Planejado |
